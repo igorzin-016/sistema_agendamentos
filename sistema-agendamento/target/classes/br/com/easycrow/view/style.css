@@ -1,0 +1,81 @@
+/* Design SaaS Moderno para EasyCrow */
+
+.root {
+    -fx-background-color: -color-bg-subtle;
+    -fx-font-family: 'Inter', 'System';
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #1A202C; /* Cor SaaS Profunda */
+}
+
+/* Cards SaaS Estilizados */
+.card-agendamento, .card-saas {
+    -fx-background-color: -color-bg-default;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 12, 0, 0, 4);
+    -fx-border-width: 0 0 0 6;
+    -fx-border-color: transparent;
+    -fx-padding: 12 15 12 15;
+}
+
+/* Status Sidebar Indicator */
+.status-agendado { -fx-border-color: #CBD5E0; } /* Gray */
+.status-confirmado { -fx-border-color: #48BB78; } /* Green */
+.status-cancelado { -fx-border-color: #F56565; } /* Red */
+
+/* Typography */
+.nome-destaque, .cliente-nome-text {
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-text-fill: -color-fg-default;
+}
+
+.info-secundaria, .barbeiro-text, .cliente-whatsapp-text {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
+
+.horario-text {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-accent-emphasis;
+}
+
+/* Botões Modernos */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.icon-button:hover {
+    -fx-background-color: -color-bg-subtle;
+    -fx-text-fill: -color-accent-emphasis;
+}
+
+.danger-text:hover {
+    -fx-text-fill: -color-danger-emphasis;
+}
+
+/* ListViews Invisíveis (Scroll limpo) */
+.list-view {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 0 8 0;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: transparent;
+}
+
+/* Content Pane */
+.content-pane {
+    -fx-background-color: -color-bg-subtle;
+}

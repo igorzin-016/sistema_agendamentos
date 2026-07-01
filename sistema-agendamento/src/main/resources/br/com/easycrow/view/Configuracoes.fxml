@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="600.0" prefWidth="680.0" spacing="20.0" styleClass="content-pane" stylesheets="@style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.easycrow.controller.ConfiguracoesController">
+   <padding>
+      <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+   </padding>
+   <children>
+      <VBox>
+         <children>
+            <Label style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: -color-fg-default;" text="Configurações do Sistema" />
+            <Label style="-fx-text-fill: -color-fg-muted;" text="Ajuste preços, temas e gerencie mensagens automáticas." />
+         </children>
+      </VBox>
+      
+      <Separator prefWidth="200.0" />
+
+      <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+         <children>
+            <!-- Coluna Esquerda: Preços e Tema -->
+            <VBox prefWidth="300.0" spacing="20.0">
+               <children>
+                  <VBox spacing="10.0" styleClass="stat-card">
+                     <padding>
+                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #4A5568;" text="FATURAMENTO DE HOJE" />
+                        <Label fx:id="lblFaturamento" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #38A169;" text="R$ 0,00" />
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="10.0">
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="Tabela de Preços" />
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <Label text="Corte: R$" />
+                              <TextField fx:id="txtPrecoCorte" prefWidth="80.0" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <Label text="Barba: R$" />
+                              <TextField fx:id="txtPrecoBarba" prefWidth="80.0" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <Label text="Sobrancelha: R$" />
+                              <TextField fx:id="txtPrecoSobrancelha" prefWidth="80.0" />
+                           </children>
+                        </HBox>
+                        <Button fx:id="btnSalvarPrecos" onAction="#onSalvarConfiguracoes" styleClass="button-outlined" text="Salvar Preços" />
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="10.0">
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="Aparência" />
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                           <children>
+                              <Label text="Modo Escuro" />
+                              <ToggleButton fx:id="btnModoEscuro" mnemonicParsing="false" onAction="#onToggleTema" text="Desativado" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+
+            <!-- Coluna Direita: Mensagens -->
+            <VBox spacing="10.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label style="-fx-font-weight: bold;" text="Texto Padrão de Reengajamento (WhatsApp)" />
+                  <TextArea fx:id="txtAreaMensagem" prefHeight="200.0" wrapText="true" />
+                  <Button fx:id="btnSalvarConfig" mnemonicParsing="false" onAction="#onSalvarConfiguracoes" styleClass="accent" text="Salvar Mensagem" />
+                  <Label style="-fx-text-fill: -color-fg-muted; -fx-font-size: 11px;" text="Dica: Use [Nome] para o sistema substituir pelo nome do cliente." />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</VBox>

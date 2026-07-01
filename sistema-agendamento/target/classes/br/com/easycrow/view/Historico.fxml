@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="600.0" prefWidth="800.0" spacing="20.0" styleClass="content-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.easycrow.controller.HistoricoController">
+   <padding>
+      <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+   </padding>
+   <children>
+      <VBox>
+         <children>
+            <Label style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: -color-fg-default;" text="Histórico de Atendimentos" />
+            <Label style="-fx-text-fill: -color-fg-muted;" text="Visualize todos os serviços finalizados." />
+         </children>
+      </VBox>
+      
+      <TableView fx:id="tableHistorico" prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS" styleClass="edge-to-edge">
+        <columns>
+          <TableColumn fx:id="colData" prefWidth="150.0" text="Data/Hora" />
+          <TableColumn fx:id="colBarbeiro" prefWidth="150.0" text="Barbeiro" />
+          <TableColumn fx:id="colCliente" prefWidth="200.0" text="Cliente" />
+          <TableColumn fx:id="colServicos" prefWidth="200.0" text="Serviços" />
+          <TableColumn fx:id="colValor" prefWidth="100.0" text="Valor" />
+        </columns>
+      </TableView>
+   </children>
+</VBox>
